@@ -24,7 +24,7 @@ loadComments();
 * ========== CTA (hidethis) ==========
 **/
 document.addEventListener("DOMContentLoaded", function () {
-    const ctaTime = (60 * 35) + 55;
+    const ctaTime = 10; // 10 seconds
     // const ctaTime = 6;
     const partOpenCta = new URLSearchParams(window.location.search).get('part');
     const hidethisEls = document.querySelectorAll(".hidethis");
@@ -317,3 +317,35 @@ function throttle(fn, delay) {
         }
     };
 }
+/**
+ * ========== PRODUCT COMPOSITION TOGGLE ==========
+ **/
+/**
+ * ========== PRODUCT COMPOSITION TOGGLE ==========
+ **/
+document.addEventListener('DOMContentLoaded', function() {
+    const toggleBtn = document.getElementById('toggle-composition');
+    const label = document.getElementById('product-label');
+
+    if (toggleBtn && label) {
+        toggleBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+
+            const isHidden = label.style.display === 'none' || label.style.display === '';
+
+            if (isHidden) {
+                label.style.display = 'block';
+
+                // Smooth scroll to label
+                setTimeout(() => {
+                    label.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'nearest'
+                    });
+                }, 100);
+            } else {
+                label.style.display = 'none';
+            }
+        });
+    }
+});
