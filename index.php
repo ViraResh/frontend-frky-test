@@ -271,15 +271,16 @@ include_once("includes/banner-txt-by-date.php");
                     <p class="pt-md-1 pt-3 bubbleOpen" id="price-table">
                         Choisissez votre offre :
                     </p>
+                    </p>
 
                     <ul class="nav nav-pills mb-3 custom-nav-box" id="pills-tab" role="tablist">
                         <li class="nav-item choiceBtn" role="presentation" data-qty="6">
-                            <a class="nav-link active" id="pills-home-tab" data-toggle="pill" href="#pills-home" role="tab" aria-controls="pills-home" aria-selected="true">
+                            <a class="nav-link" id="pills-home-tab" data-toggle="pill" href="#pills-home" role="tab" aria-controls="pills-home" aria-selected="true">
 
                                 <div class="row pt-2">
                                     <div class="col-md-2 col-lg-1 col-2">
-                                        <span class="empty-check empty1" style="display:none"></span>
-                                        <span class="filled-check fill1">
+                                        <span class="empty-check empty1"></span>
+                                        <span class="filled-check fill1" style="display:none">
                                             <i class="fa fa-check"></i>
                                         </span>
 
@@ -322,15 +323,12 @@ include_once("includes/banner-txt-by-date.php");
                             </a>
                         </li>
                         <li class="nav-item choiceBtn" role="presentation" data-qty="3">
-                            <a class="nav-link" id="pills-profile-tab" data-toggle="pill" href="#pills-profile" role="tab" aria-controls="pills-profile" aria-selected="false">
-
-
-
+                            <a class="nav-link active" id="pills-profile-tab" data-toggle="pill" href="#pills-profile" role="tab" aria-controls="pills-profile" aria-selected="false">
 
                                 <div class="row pt-2">
                                     <div class="col-md-2 col-lg-1 col-2">
-                                        <span class="empty-check empty2"></span>
-                                        <span class="filled-check fill2" style="display:none">
+                                        <span class="empty-check empty2" style="display:none"></span>
+                                        <span class="filled-check fill2">
                                             <i class=" fa fa-check">
                                             </i>
                                         </span>
@@ -418,7 +416,7 @@ include_once("includes/banner-txt-by-date.php");
 
 
                     <div class="pt-3">
-                        <a href="etape-2.php?choice=6" class="btn btn-pager w-100 btn-shadow btn-big offerBtn">
+                        <a href="etape-2.php?choice=3" class="btn btn-pager w-100 btn-shadow btn-big offerBtn">
                             CLIQUEZ ICI POUR RÉSERVER VOTRE RÉDUCTION
                         </a>
                     </div>
@@ -1496,7 +1494,7 @@ include_once("includes/banner-txt-by-date.php");
         <script src="assets/js/timer-offer-pages.js"></script>
         <script>
             // Offer BTN. 
-            let currentChoice = 6;
+            let currentChoice = 3;
             let choiceBtns = document.querySelectorAll('.choiceBtn');
             let offerBtn = document.querySelector('.offerBtn');
 

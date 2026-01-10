@@ -12,7 +12,7 @@ $img6 = "assets/images/hepaliv_6-p_no-macaron.png";
 $choice = strip_tags(strtolower($_GET["choice"]));
 
 if($choice == "")
-	$choice = 6;
+	$choice = 3;
 
 define('CHOICE', $choice);
 
@@ -31,7 +31,11 @@ else if (CHOICE == 6) {
 }
 else {};
 
-$page_suivante = "/faites-le-plein.php";
+if (CHOICE == 6) {
+    $page_suivante = "faites-le-plein-6.php";
+} else {
+    $page_suivante = "faites-le-plein.php";
+}
 
 include("includes/contact-variables.php");
 $contact = getContactVariables('fr');
